@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecom-ESGI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ecom-ESGI</h1>
+        </header>
+
+        <main>
+            <section id="categories-section">
+                <h2>Catégories</h2>
+                <div>
+                    <input type="text" id="category-input" placeholder="Nom de la catégorie">
+                    <button onclick="handleAddCategory()">Ajouter catégorie</button>
+                </div>
+                <div>
+                    <input type="text" id="parent-category-input" placeholder="Catégorie parente">
+                    <input type="text" id="subcategory-input" placeholder="Sous-catégorie">
+                    <button onclick="handleAddSubCategory()">Ajouter sous-catégorie</button>
+                </div>
+                <div id="categories-display"></div>
+            </section>
+
+            <section id="products-section">
+                <h2>Produits</h2>
+                <div>
+                    <input type="number" id="product-id" placeholder="ID">
+                    <input type="text" id="product-name" placeholder="Nom">
+                    <input type="number" id="product-price" placeholder="Prix">
+                    <input type="text" id="product-category" placeholder="Catégorie">
+                    <button onclick="handleAddProduct()">Ajouter produit</button>
+                </div>
+                <div>
+                    <input type="number" id="search-id" placeholder="Rechercher par ID">
+                    <button onclick="handleSearchProduct()">Rechercher</button>
+                    <button onclick="handleSortByPrice()">Trier par prix</button>
+                    <button onclick="handleSortByName()">Trier par nom</button>
+                </div>
+                <div id="products-display"></div>
+                <div id="search-result"></div>
+            </section>
+
+            <section id="cart-section">
+                <h2>Panier</h2>
+                <div>
+                    <input type="number" id="cart-product-id" placeholder="ID produit">
+                    <button onclick="handleAddToCart()">Ajouter au panier</button>
+                    <button onclick="handleRemoveFromCart()">Retirer du panier</button>
+                </div>
+                <div id="cart-display"></div>
+            </section>
+
+            <section id="orders-section">
+                <h2>Commandes</h2>
+                <div>
+                    <input type="text" id="order-input" placeholder="Nom de la commande">
+                    <button onclick="handleAddOrder()">Ajouter commande</button>
+                    <button onclick="handleProcessOrder()">Traiter commande</button>
+                </div>
+                <div id="orders-display"></div>
+            </section>
+
+            <section id="bonus-section">
+                <h2>Historique</h2>
+                <div>
+                    <button onclick="handleUndo()">Annuler dernière action</button>
+                    <button onclick="handleRedo()">Refaire</button>
+                </div>
+                <div id="history-display"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
